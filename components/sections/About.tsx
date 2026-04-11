@@ -51,8 +51,7 @@ export default function About() {
                 That&apos;s me.
               </p>
               <p className="text-body-lg text-text-secondary">
-                I built ArbHunter, an AI platform that finds ad arbitrage opportunities
-                before your morning coffee gets cold. Currently building Cravd, because
+                I built <span className="text-accent font-medium">Lumio</span>, an AI creative studio that turns any website into on-brand ad creatives in seconds. Before that, ArbHunter - an AI platform for ad arbitrage. Currently building Cravd, because
                 Dubai&apos;s food scene deserves better than a 5-star rating system. As a <span className="text-accent font-medium">performance marketer</span> and <span className="text-accent font-medium">SEO strategist</span>, I don&apos;t just build products, I grow them.
               </p>
               <p className="text-body-lg text-text-secondary">

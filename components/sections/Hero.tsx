@@ -27,7 +27,7 @@ export default function Hero() {
               highlightClass="text-accent"
             />
             <TextReveal
-              text="Performance marketer, SEO strategist, and full-time shipper. Currently cooking up Cravd. Previously launched ArbHunter into the wild."
+              text="Performance marketer, SEO strategist, and full-time shipper. Recently shipped Lumio. Currently cooking up Cravd. Previously launched ArbHunter into the wild."
               as="p"
               className="text-body-lg text-text-secondary mt-6 max-w-xl"
               mode="words"

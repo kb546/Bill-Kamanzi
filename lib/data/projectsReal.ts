@@ -63,11 +63,87 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'lumio',
+    slug: 'lumio',
+    title: 'Lumio',
+    client: 'Long Tail Ventures',
+    year: '2026',
+    category: ['Full-Stack SaaS', 'Next.js', 'AI/ML', 'Performance Marketing'],
+    description: 'AI-powered creative studio for performance marketing teams. Extracts brand kits from any URL and generates scored ad creatives across seven proven frameworks - all in seconds.',
+    longDescription: 'Lumio is an AI creative studio I built for Long Tail Ventures that transforms how performance marketing teams produce ad creatives. Paste any website URL and Lumio extracts your complete brand kit - logo, colors, fonts, and voice - in 30 seconds. Then choose from seven proven creative frameworks (Problem/Solution, Social Proof, Feature Spotlight, Before & After, Urgency/FOMO, Founder Story, or Custom) to generate on-brand ad variations with built-in performance scoring.',
+    heroImage: '/images/projects/lumio/lumio-hero.png',
+    logo: '/images/projects/lumio/lumio-app-icon.png',
+    cardLogo: '/images/projects/lumio/lumio-app-icon.png',
+    images: [
+      '/images/projects/lumio/lumio-hero.png',
+      '/images/projects/lumio/lumio-features.png',
+      '/images/projects/lumio/lumio-how-it-works.png',
+    ],
+    gradientFrom: '#3c71ec',
+    gradientTo: '#1a1a2e',
+
+    overview: 'Performance marketing teams waste days waiting on designers, briefing agencies, and iterating on generic ad creatives that don\'t convert. Lumio eliminates this bottleneck by combining AI-powered brand extraction with structured creative generation. From brand kit to scored, download-ready creatives in one session - no designers, no briefing documents, no waiting.',
+
+    myRole: [
+      'Full-stack development (Next.js 16, TypeScript, React 19)',
+      'AI integration (Anthropic, OpenAI, Google GenAI, Fal AI, Vercel AI SDK)',
+      'Brand extraction pipeline (Cheerio, Sharp, SVG/PNG detection)',
+      'Creative generation engine with 7 framework templates',
+      'Performance scoring system for generated creatives',
+      'Database architecture & auth (Supabase + SSR)',
+      'UI/UX design (Tailwind v4, shadcn/ui, Framer Motion)',
+      'Deployment & infrastructure (Vercel)',
+    ],
+
+    challenges: [
+      'Extracting accurate brand elements from arbitrary websites with varying HTML structures',
+      'Generating creatives that maintain brand consistency across different frameworks',
+      'Building a scoring system that meaningfully predicts ad performance',
+      'Handling multiple AI providers (Anthropic, OpenAI, Google, Fal) with graceful fallbacks',
+    ],
+
+    solutions: [
+      'Built a multi-pass extraction pipeline using Cheerio for HTML parsing and Sharp for image processing',
+      'Designed framework-specific prompt engineering that bakes brand guidelines into every generation',
+      'Implemented a scoring algorithm based on proven performance marketing heuristics',
+      'Created a provider-agnostic AI layer using Vercel AI SDK with automatic failover',
+    ],
+
+    results: [
+      {
+        metric: 'Brand Extraction',
+        value: '30s',
+        description: 'Complete brand kit extracted from any URL - logo, colors, fonts, and voice'
+      },
+      {
+        metric: 'Creative Frameworks',
+        value: '7',
+        description: 'Proven ad frameworks: Problem/Solution, Social Proof, Feature Spotlight, and more'
+      },
+      {
+        metric: 'AI Models',
+        value: '4+',
+        description: 'Integrated Anthropic, OpenAI, Google GenAI, and Fal AI for generation pipeline'
+      }
+    ],
+
+    services: ['Full-Stack Development', 'AI Integration', 'Product Design', 'Performance Marketing'],
+    technologies: ['Next.js 16', 'React 19', 'TypeScript', 'Supabase', 'Anthropic SDK', 'OpenAI', 'Google GenAI', 'Fal AI', 'Vercel AI SDK', 'Tailwind v4', 'shadcn/ui', 'Framer Motion', 'Cheerio', 'Sharp', 'Recharts'],
+
+    links: {
+      website: 'https://lumio-ltv.vercel.app/',
+    },
+
+    metaTitle: 'Lumio - AI Creative Studio for Performance Teams | Bill Kamanzi',
+    metaDescription: 'AI-powered creative studio that extracts brand kits and generates scored ad creatives across seven proven frameworks. Built with Next.js, Supabase, and multiple AI providers.',
+    keywords: ['AI creative studio', 'ad creative generation', 'brand extraction', 'performance marketing', 'SaaS', 'Next.js', 'AI', 'Supabase'],
+  },
+  {
     id: 'arbhunter',
     slug: 'arbhunter',
     title: 'ArbHunter',
     client: 'Personal Project',
-    year: '2025',
+    year: '2026',
     category: ['Full-Stack SaaS', 'Next.js', 'AI/ML', 'Performance Marketing'],
     description: 'AI-powered ad arbitrage platform: niche discovery using Google Trends and Meta API data, creative generation with A/B testing, and campaign management dashboard.',
     longDescription: 'ArbHunter is a SaaS platform I built to automate the process of finding profitable ad arbitrage opportunities. It combines AI-powered niche discovery with real-time data from Google Trends and Meta\'s advertising API to surface high-potential opportunities, generate ad creatives, and manage campaigns from a single dashboard.',
@@ -136,11 +212,11 @@ export const projects: Project[] = [
     id: 'quackr',
     slug: 'quackr',
     title: 'Quackr',
-    client: 'Quackr',
+    client: 'Long Tail Ventures (Client)',
     year: '2025',
-    category: ['Social Media Marketing', 'Content Creation', 'Community Management', 'SEO & Digital Marketing'],
-    description: 'Launched and scaled Quackr\'s social media presence from scratch across TikTok, X, LinkedIn, and YouTube, achieving nearly 1M combined views through strategic content and engaging visuals.',
-    longDescription: 'Building a social media empire from the ground up. Quackr needed a strategic voice across every major platform, and that\'s exactly what I delivered. From conceptualizing viral TikTok content to crafting professional LinkedIn posts, I managed the entire social media lifecycle. The result? Nearly 1 million combined views across TikTok and YouTube, and a thriving community on X, LinkedIn, and beyond. Every banner, every post, every comment, strategically designed to drive engagement and build brand awareness.',
+    category: ['SEO Strategy', 'Google Ads', 'Meta Ads', 'Social Media Marketing'],
+    description: 'SEO strategist and marketing lead for Quackr. Ran Google Ads and Meta Ads, built blog content calendars, executed backlink outreach, and scaled social media to ~1M views. One of the first brands on Lumio.',
+    longDescription: 'As SEO strategist and marketing lead, I owned the full growth stack for Quackr. From SEO (keyword research, blog content calendars, backlink outreach, on-page optimization) to paid acquisition (Google Ads, Meta Ads) to organic social (TikTok, YouTube, X, LinkedIn). Built the social media presence from zero to ~1M combined views, managed paid ad campaigns end-to-end, and established Quackr as one of the first brands on Lumio, the AI creative studio I built for generating on-brand ad creatives.',
     heroImage: '/images/projects/quackr/quackr-homepage-screenshot.png',
     logo: '/images/projects/quackr/quackr-icon-logo.png',
     cardLogo: '/images/projects/quackr/quackr-icon-logo.png',
@@ -158,14 +234,16 @@ export const projects: Project[] = [
     overview: 'Quackr, a temporary phone number SaaS platform developed by Long Tail Ventures, needed to establish a strong social media presence across multiple platforms to connect with their target audience and build brand awareness. Starting from zero followers, I was tasked with creating, managing, and scaling their entire social media strategy across TikTok, YouTube, X (Twitter), LinkedIn, and other platforms. The challenge was not just about creating content. It was about building a community, establishing a brand voice, and driving measurable engagement that would translate into business growth.',
     
     myRole: [
+      'SEO Strategy (Keyword Research, Backlinks, Content Calendars, On-Page Optimization)',
+      'Google Ads Campaign Management',
+      'Meta Ads Campaign Management',
       'Social Media Strategy & Management (All Platforms)',
       'Content Creation & Copywriting',
       'Blog Content Writing & SEO',
       'Graphic Design (Banners, Posts, Thumbnails)',
       'Platform Setup from Scratch (TikTok, YouTube)',
       'Community Engagement & Growth',
-      'Analytics & Performance Tracking',
-      'Brand Voice Development'
+      'First Brand Onboarded to Lumio (AI Creative Studio)',
     ],
     
     challenges: [
@@ -203,8 +281,8 @@ export const projects: Project[] = [
       }
     ],
     
-    services: ['Social Media Marketing', 'Content Creation', 'Blog Writing & SEO', 'Graphic Design', 'Community Management', 'Brand Strategy'],
-    technologies: ['TikTok', 'X (Twitter)', 'LinkedIn', 'YouTube', 'Canva', 'Adobe Creative Suite', 'Buffer', 'Analytics Tools'],
+    services: ['SEO Strategy', 'Google Ads', 'Meta Ads', 'Social Media Marketing', 'Content Creation', 'Blog Writing & SEO', 'Graphic Design', 'Community Management'],
+    technologies: ['Google Ads', 'Meta Ads Manager', 'Google Search Console', 'Ahrefs', 'TikTok', 'X (Twitter)', 'LinkedIn', 'YouTube', 'Canva', 'Adobe Creative Suite', 'Lumio'],
     
     links: {
       website: 'https://quackr.io/',
@@ -225,7 +303,7 @@ export const projects: Project[] = [
     id: 'beyond-catering',
     slug: 'beyond-catering',
     title: 'Beyond Catering',
-    client: 'Beyond Catering',
+    client: 'Beyond Catering (Client)',
     year: '2025',
     category: ['WordPress Development', 'Social Media Marketing', 'SEO & Digital Marketing', 'Content Strategy'],
     description: 'Led a team to develop Beyond Catering\'s main website and personally built their blog site using WordPress and Blocksy theme. Established their digital footprint with Google My Business setup and LinkedIn management.',
@@ -306,7 +384,7 @@ export const projects: Project[] = [
     id: 'uvc',
     slug: 'uvc',
     title: 'UVC Technical Services',
-    client: 'UVC Technical Services',
+    client: 'UVC Technical Services (Client)',
     year: '2025',
     category: ['WordPress Development', 'Social Media Marketing', 'SEO & Digital Marketing', 'Content Strategy'],
     description: 'Developed UVC\'s blog platform using WordPress and Blocksy theme, creating a content hub for their facility management services. Managed their LinkedIn presence and established local search visibility through Google My Business.',

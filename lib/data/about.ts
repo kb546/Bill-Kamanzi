@@ -43,7 +43,7 @@ export const bio = {
   subtitle: "Vibe coder, marketer, and full-time shipper",
   description: [
     "I'm Bill Kamanzi, a full-stack developer and growth marketer based in Dubai who builds products at the intersection of code, data, and marketing. The best products come from people who can't decide if they're developers or creatives. That's me.",
-    "I built ArbHunter, an AI platform that finds ad arbitrage opportunities before your morning coffee gets cold. Currently building Cravd, because Dubai's food scene deserves better than a 5-star rating system. As a performance marketer and SEO strategist, I don't just build products, I grow them.",
+    "I built Lumio, an AI creative studio that turns any website into on-brand ad creatives in seconds. Before that, ArbHunter - an AI platform for ad arbitrage. Currently building Cravd, because Dubai's food scene deserves better than a 5-star rating system. As a performance marketer and SEO strategist, I don't just build products, I grow them.",
     "RIT CS grad. Firm believer in shipping first, perfecting later, and letting the product do the talking.",
   ],
   journey: "From debugging → to deploying dreams",
@@ -77,7 +77,7 @@ export const stats = [
 export const experience: Experience[] = [
   {
     id: 'ltv-pm',
-    title: 'Performance Marketer',
+    title: 'Performance Marketer & SEO Strategist',
     company: 'Long Tail Ventures',
     location: 'Dubai, UAE',
     startDate: 'March 2025',
@@ -130,14 +130,21 @@ export const experience: Experience[] = [
 export const timelineData: TimelineEntry[] = [
   {
     id: 'ltv-pm',
-    title: 'Performance Marketer',
+    title: 'Performance Marketer & SEO Strategist',
     company: 'Long Tail Ventures',
     location: 'Dubai, UAE',
     startDate: 'March 2025',
     endDate: 'Present',
     current: true,
-    description: 'Building and scaling digital products through performance marketing, content creation, and data-driven campaigns.',
+    description: 'Building and scaling digital products through performance marketing, SEO strategy, and paid ads. Led Quackr as SEO strategist and marketing lead - ran Google Ads and Meta Ads, built blog content calendars, executed backlink outreach, and scaled social to ~1M views. Built Lumio, an AI creative studio, with Quackr as one of its first brands.',
     subItems: [
+      {
+        id: 'quackr-seo',
+        title: 'SEO Strategist & Marketing Lead',
+        company: 'Quackr',
+        relationship: 'client',
+        description: 'Led SEO, content marketing, and paid ads (Google Ads, Meta Ads). Built blog content calendars, backlink outreach, and keyword strategy. Scaled social media to ~1M views. Quackr is one of the first brands on Lumio.',
+      },
       {
         id: 'innov8',
         title: 'Marketing Specialist',
