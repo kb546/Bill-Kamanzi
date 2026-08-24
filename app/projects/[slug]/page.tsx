@@ -29,7 +29,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${project.title} | Bill Kamanzi`,
     description: project.metaDescription,
     keywords: project.keywords,
+    alternates: {
+      canonical: `/projects/${slug}`,
+    },
     openGraph: {
+      type: 'article',
+      url: `/projects/${slug}`,
       title: project.title,
       description: project.description,
       images: [project.heroImage],

@@ -1,13 +1,3 @@
-export interface Experience {
-  id: string
-  title: string
-  company: string
-  location: string
-  startDate: string
-  endDate: string
-  current?: boolean
-}
-
 export interface TimelineSubItem {
   id: string
   title: string
@@ -37,95 +27,6 @@ export interface Education {
   gpa?: string
   minor?: string
 }
-
-export const bio = {
-  tagline: "I build things people actually use.",
-  subtitle: "Vibe coder, marketer, and full-time shipper",
-  description: [
-    "I'm Bill Kamanzi, a full-stack developer and growth marketer based in Dubai who builds products at the intersection of code, data, and marketing. The best products come from people who can't decide if they're developers or creatives. That's me.",
-    "I built Lumio, an AI creative studio that turns any website into on-brand ad creatives in seconds. Before that, ArbHunter - an AI platform for ad arbitrage. Currently building Cravd, because Dubai's food scene deserves better than a 5-star rating system. As a performance marketer and SEO strategist, I don't just build products, I grow them.",
-    "RIT CS grad. Firm believer in shipping first, perfecting later, and letting the product do the talking.",
-  ],
-  journey: "From debugging → to deploying dreams",
-}
-
-export const metrics = [
-  {
-    value: '15+',
-    label: 'Projects Completed',
-  },
-  {
-    value: '20+',
-    label: 'Technologies',
-  },
-  {
-    value: '1+',
-    label: 'Year Experience',
-  },
-]
-
-export const aboutHero = {
-  heading: "About Me",
-  intro: "Hello! I'm Bill Kamanzi, a Performance Marketer, Data Scientist & Web Developer combining data-driven insights with creative solutions to transform ideas into seamless digital experiences through strategic campaigns and innovative development.",
-}
-
-export const stats = [
-  { value: '1+', label: 'Experience' },
-  { value: '15+', label: 'Projects' },
-]
-
-export const experience: Experience[] = [
-  {
-    id: 'ltv-pm',
-    title: 'Performance Marketer & SEO Strategist',
-    company: 'Long Tail Ventures',
-    location: 'Dubai, UAE',
-    startDate: 'March 2025',
-    endDate: 'Present',
-    current: true,
-  },
-  {
-    id: 'innov8',
-    title: 'Marketing Specialist',
-    company: 'Innov8 Business Incubator',
-    location: 'Dubai, UAE',
-    startDate: 'February 2025',
-    endDate: 'Present',
-    current: true,
-  },
-  {
-    id: 'ltv-trainee',
-    title: 'Trainee - Performance Marketing & Data Analysis',
-    company: 'Long Tail Ventures',
-    location: 'Dubai, UAE',
-    startDate: 'January 2025',
-    endDate: 'March 2025',
-  },
-  {
-    id: 'accenture',
-    title: 'Data Analytics and Visualization',
-    company: 'Accenture North America',
-    location: 'Dubai, UAE',
-    startDate: 'August 2024',
-    endDate: 'August 2024',
-  },
-  {
-    id: 'dpworld',
-    title: 'IT Intern',
-    company: 'DP World',
-    location: 'Dubai, UAE',
-    startDate: 'July 2023',
-    endDate: 'September 2023',
-  },
-  {
-    id: 'crimsonlogic',
-    title: 'IT Intern',
-    company: 'CrimsonLogic',
-    location: 'Abu Dhabi, UAE',
-    startDate: 'May 2022',
-    endDate: 'August 2022',
-  },
-]
 
 export const timelineData: TimelineEntry[] = [
   {

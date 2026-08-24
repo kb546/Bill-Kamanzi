@@ -37,6 +37,9 @@ export const metadata: Metadata = {
   keywords: ['Full-Stack Developer', 'Product Engineer', 'Growth Marketer', 'SEO Strategist', 'Performance Marketing', 'React Developer', 'Next.js Developer', 'Web Developer Dubai', 'Growth Engineer', 'SaaS', 'Data Science'],
   authors: [{ name: 'Bill Kamanzi' }],
   creator: 'Bill Kamanzi',
+  alternates: {
+    canonical: '/',
+  },
   icons: {
     icon: [
       { url: '/favicon.png', type: 'image/png' },
